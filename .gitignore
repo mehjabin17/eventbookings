@@ -1,0 +1,274 @@
+# ===========================================
+# EventBookings Playwright Test Suite
+# Comprehensive .gitignore
+# ===========================================
+
+# Environment Variables & Secrets
+# ===========================================
+# Note: .env is allowed for this project as an example template
+.env.local
+.env.development
+.env.test
+.env.production
+.env.staging
+
+# Never commit credentials or sensitive data
+config/secrets.json
+credentials.json
+auth-keys.json
+
+# Playwright Generated Files
+# ===========================================
+
+# Test Results & Reports
+test-results/
+playwright-report/
+blob-report/
+playwright/.cache/
+
+# Screenshots & Videos (Optional - you might want to keep some)
+screenshots/
+test-results/
+**/screenshots/
+**/videos/
+
+# Trace Files
+trace.zip
+traces/
+*.trace
+
+# Playwright Cache & Downloads
+~/.cache/ms-playwright/
+playwright-browsers/
+
+# Browser Downloads
+downloads/
+temp-downloads/
+
+# Node.js & NPM
+# ===========================================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+.pnpm-debug.log*
+
+# Package Manager Files
+package-lock.json.bak
+yarn.lock.bak
+.npmrc.local
+
+# Runtime & Cache
+.npm
+.eslintcache
+.stylelintcache
+.cache/
+.tmp/
+.temp/
+
+# Operating System Files
+# ===========================================
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+*.stackdump
+[Dd]esktop.ini
+$RECYCLE.BIN/
+*.cab
+*.msi
+*.msix
+*.msm
+*.msp
+*.lnk
+
+# macOS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+.AppleDouble
+.LSOverride
+Icon
+
+# Linux
+*~
+.directory
+.Trash-*
+
+# IDE & Editor Files
+# ===========================================
+
+# Visual Studio Code
+.vscode/
+!.vscode/extensions.json
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+*.code-workspace
+
+# JetBrains IDEs
+.idea/
+*.iws
+*.iml
+*.ipr
+out/
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# Atom
+.atom/
+
+# Vim
+*.swp
+*.swo
+*~
+Session.vim
+.netrwhist
+
+# Emacs
+*~
+\#*\#
+/.emacs.desktop
+/.emacs.desktop.lock
+*.elc
+auto-save-list
+tramp
+.\#*
+
+# Log Files
+# ===========================================
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Test specific logs
+test.log
+debug.log
+error.log
+playwright.log
+
+# Coverage & Testing
+# ===========================================
+coverage/
+*.lcov
+.nyc_output
+.coverage
+htmlcov/
+.tox/
+.nox/
+.coverage.*
+nosetests.xml
+coverage.xml
+pytest_cache/
+.pytest_cache/
+
+# Build & Distribution
+# ===========================================
+dist/
+build/
+out/
+target/
+*.tgz
+*.tar.gz
+
+# TypeScript (if you add TS later)
+# ===========================================
+*.tsbuildinfo
+tsconfig.tsbuildinfo
+
+# Temporary Files
+# ===========================================
+*.tmp
+*.temp
+.tmp/
+.temp/
+tmp/
+temp/
+
+# Local Configuration
+# ===========================================
+.local
+.config/local.json
+local-config.json
+user-config.json
+
+# Database Files (if any)
+# ===========================================
+*.db
+*.sqlite
+*.sqlite3
+
+# Backup Files
+# ===========================================
+*.bak
+*.backup
+*.old
+*~
+
+# Archives
+# ===========================================
+*.7z
+*.dmg
+*.gz
+*.iso
+*.jar
+*.rar
+*.tar
+*.zip
+
+# Custom Project Exclusions
+# ===========================================
+
+# Custom test data (if sensitive)
+test-data/sensitive/
+mock-data/real-*
+
+# Documentation drafts
+docs/drafts/
+*.draft.*
+
+# Personal notes
+NOTES.md
+TODO.md
+personal-*
+
+# Experimental files
+experimental/
+sandbox/
+scratch/
+
+# Performance & Profiling
+# ===========================================
+*.prof
+*.heapprofile
+*.heapsnapshot
+
+# Optional: Keep Some Generated Files
+# ===========================================
+# Uncomment if you want to commit certain files:
+
+# Keep example screenshots for documentation
+# !screenshots/examples/
+# !screenshots/documentation/
+
+# Keep baseline test images
+# !test-results/baselines/
+
+# Keep specific configuration examples
+# !.env.example
+# !config/example.json
+
+# ===========================================
+# End of .gitignore
+# ===========================================

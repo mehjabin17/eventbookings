@@ -1,0 +1,54 @@
+{
+  "name": "eventbookings-playwright-tests",
+  "version": "1.0.0",
+  "description": "Comprehensive E2E testing suite for EventBookings authentication flows",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:debug": "playwright test --debug",
+    "test:ui": "playwright test --ui",
+    "test:signup": "playwright test --grep @signup",
+    "test:login": "playwright test --grep @login", 
+    "test:sequential": "playwright test sequential-auth.spec.js --workers=1",
+    "test:complete-flow": "playwright test --grep @complete-flow",
+    "test:validation": "playwright test --grep 'validation|invalid|weak|empty'",
+    "test:chromium": "playwright test --project=chromium",
+    "test:firefox": "playwright test --project=firefox",
+    "test:webkit": "playwright test --project=webkit",
+    "test:mobile": "playwright test --project=mobile-chrome",
+    "test:mobile-safari": "playwright test --project=mobile-safari",
+    "test:mobile-only": "playwright test mobile-signup.spec.js",
+    "test:mobile-headed": "playwright test --project=mobile-safari --headed",
+    "test:desktop-only": "playwright test --project=chromium --project=firefox --project=webkit",
+    "test:parallel": "playwright test --workers=3",
+    "test:mobile-sequential": "playwright test --project=mobile-safari --workers=1",
+    "test:order": "npm run test:signup && npm run test:login && npm run test:complete-flow",
+    "report": "playwright show-report",
+    "report:open": "npx playwright show-report",
+    "install-browsers": "playwright install",
+    "test:quick": "playwright test simple-signup.spec.js --headed",
+    "test:simple": "playwright test simple-signup.spec.js",
+    "test:smoke": "playwright test --grep 'Valid signup|Valid login'",
+    "test:negative": "playwright test --grep 'weak password|invalid|empty'",
+    "clean": "rm -rf test-results playwright-report screenshots",
+    "setup": "npm install && npx playwright install"
+  },
+  "keywords": [
+    "playwright",
+    "e2e",
+    "testing",
+    "authentication",
+    "page-object-model"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "dependencies": {
+    "@playwright/test": "^1.40.0",
+    "dotenv": "^16.3.1"
+  },
+  "devDependencies": {},
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
